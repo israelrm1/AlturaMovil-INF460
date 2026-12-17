@@ -1,0 +1,62 @@
+[
+  {
+    "title": "iPhone 5s",
+    "brand": "Apple",
+    "price": 199.99
+  },
+  {
+    "title": "iPhone 6",
+    "brand": "Apple",
+    "price": 299.99
+  },
+  {
+    "title": "iPhone 13 Pro",
+    "brand": "Apple",
+    "price": 1099.99
+  },
+  {
+    "title": "iPhone X",
+    "brand": "Apple",
+    "price": 899.99
+  },
+  {
+    "title": "Oppo A57",
+    "brand": "Oppo",
+    "price": 249.99
+  },
+  {
+    "title": "Oppo F19 Pro Plus",
+    "brand": "Oppo",
+    "price": 399.99
+  },
+  {
+    "title": "Oppo K1",
+    "brand": "Oppo",
+    "price": 299.99
+  },
+  {
+    "title": "Realme C35",
+    "brand": "Realme",
+    "price": 149.99
+  },
+  {
+    "title": "Realme X",
+    "brand": "Realme",
+    "price": 299.99
+  },
+  {
+    "title": "Realme XT",
+    "brand": "Realme",
+    "price": 349.99
+  },
+  {
+    "title": "Samsung Galaxy S7",
+    "brand": "Samsung",
+    "price": 299.99
+  },
+  {
+    "title": "Samsung Galaxy S8",
+    "brand": "Samsung",
+    "price": 499.99
+  }
+]
